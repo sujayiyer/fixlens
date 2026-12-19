@@ -2,6 +2,8 @@
 
 ![hit@1](https://img.shields.io/badge/hit%401-86.7%25-brightgreen) ![hit@3](https://img.shields.io/badge/hit%403-100%25-brightgreen) ![refusals](https://img.shields.io/badge/correct%20refusals-90%25-green) ![eval mode](https://img.shields.io/badge/eval%20mode-no--gemini%20%2B%20local-lightgrey)
 
+**Live demo: [fixlens-ten.vercel.app](https://fixlens-ten.vercel.app)** (local mode: no API keys, try the example photos or type a problem)
+
 **Snap what's broken. FixLens finds the exact repair-guide page, highlights the part, and walks you through the fix.**
 
 A multimodal, agentic RAG repair assistant: photo → read → plan → hybrid search → verify → locate → step-by-step fix mode with branching, safety-first steps and a live agent trace.
