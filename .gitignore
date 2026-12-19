@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.local
+.env*.local
+!.env.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Indexer output
+indexer/out/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
