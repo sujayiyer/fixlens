@@ -1,0 +1,41 @@
+[
+  {
+    "id": "clogged-nozzle",
+    "label": "Clogged nozzle",
+    "image": "/pages/ifixit-140666-06.webp",
+    "reading": {
+      "device_guess": "3D printer",
+      "model_guess": "Prusa i3 MK3",
+      "error_code": null,
+      "led_state": null,
+      "symptom": "Clogged nozzle: a wrench is gripping the heater block below the extruder fan, as if to unscrew or clean the nozzle",
+      "confidence": 0.8
+    }
+  },
+  {
+    "id": "filament-sensor",
+    "label": "Filament sensor",
+    "image": "/pages/ifixit-170979-02.webp",
+    "reading": {
+      "device_guess": "3D printer",
+      "model_guess": "Prusa i3 MK3",
+      "error_code": null,
+      "led_state": null,
+      "symptom": "Filament sensor problem: top of the extruder with the two cover screws that hold the filament sensor cover",
+      "confidence": 0.75
+    }
+  },
+  {
+    "id": "loose-belt",
+    "label": "Loose X belt",
+    "image": "/pages/ifixit-171589-05.webp",
+    "reading": {
+      "device_guess": "3D printer",
+      "model_guess": "Prusa i3 MK3",
+      "error_code": null,
+      "led_state": null,
+      "symptom": "X-axis belt has lost tension; the belt needs re-tensioning or replacement",
+      "confidence": 0.8
+    }
+  }
+]

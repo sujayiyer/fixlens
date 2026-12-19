@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-19T03:39:47.480Z",
+  "mode": "no-gemini + local",
+  "cases": 20,
+  "hit_at_1": 0.867,
+  "hit_at_3": 1,
+  "mean_iou": null,
+  "refusal_accuracy": 0.9
+}

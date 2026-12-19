@@ -1,0 +1,20 @@
+{"id": "t01", "text": "nozzle is clogged, no filament coming out", "expected_doc_ids": ["ifixit-140666"]}
+{"id": "t02", "text": "filament sensor not detecting filament", "expected_doc_ids": ["ifixit-170979"]}
+{"id": "t03", "text": "X axis belt is loose", "expected_doc_ids": ["ifixit-171589"]}
+{"id": "t04", "text": "printer carriage wobbles on the X axis", "expected_doc_ids": ["ifixit-171596", "ifixit-171593"]}
+{"id": "t05", "text": "Y axis makes a grinding noise, bearings worn", "expected_doc_ids": ["ifixit-171600"]}
+{"id": "t06", "text": "Z axis bearings are worn", "expected_doc_ids": ["ifixit-171597"]}
+{"id": "t07", "text": "how often should I do maintenance on my printer", "expected_doc_ids": ["ifixit-158010"]}
+{"id": "t08", "text": "cold pull to clean the hotend", "expected_doc_ids": ["ifixit-140666"]}
+{"id": "t09", "text": "replace the X carriage", "expected_doc_ids": ["ifixit-171596"]}
+{"id": "t10", "text": "replace the nozzle on my Prusa MK2", "expected_doc_ids": ["ifixit-98094"]}
+{"id": "t11", "text": "X axis bearings need replacing", "expected_doc_ids": ["ifixit-171593"]}
+{"id": "t12", "text": "heated bed bracket wobbles on the Y axis", "expected_doc_ids": ["ifixit-171600"]}
+{"id": "e01", "example": "clogged-nozzle", "expected_doc_ids": ["ifixit-140666"], "expected_page_id": "ifixit-140666-06"}
+{"id": "e02", "example": "filament-sensor", "expected_doc_ids": ["ifixit-170979"], "expected_page_id": "ifixit-170979-02"}
+{"id": "e03", "example": "loose-belt", "expected_doc_ids": ["ifixit-171589"]}
+{"id": "r01", "text": "my dishwasher leaks water from the door", "expect_refusal": true}
+{"id": "r02", "text": "laptop screen is cracked", "expect_refusal": true}
+{"id": "r03", "text": "car engine makes a knocking noise", "expect_refusal": true}
+{"id": "r04", "text": "phone battery is swollen", "expect_refusal": true}
+{"id": "r05", "text": "washing machine won't drain", "expect_refusal": true}

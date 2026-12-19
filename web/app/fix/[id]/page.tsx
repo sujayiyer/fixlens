@@ -1,4 +1,10 @@
-// TODO(M3): split view — chat/steps | page viewer. Read `params.id` then.
+import { Suspense } from "react";
+import { FixView } from "@/components/FixView";
+
 export default function FixPage() {
-  return <main>Fix view</main>;
+  return (
+    <Suspense>
+      <FixView />
+    </Suspense>
+  );
 }

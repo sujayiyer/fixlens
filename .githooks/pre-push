@@ -1,0 +1,14 @@
+#!/bin/sh
+# Re-checks every commit about to be pushed (catches rebases, cherry-picks, env overrides).
+. "$(git rev-parse --show-toplevel)/.githooks/identity.sh"
+zero=0000000000000000000000000000000000000000
+while read -r _ local_sha _ remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue
+  if [ "$remote_sha" = "$zero" ]; then range="$local_sha"; else range="$remote_sha..$local_sha"; fi
+  for c in $(git rev-list "$range"); do
+    check_ident "author of ${c%"${c#???????}"}" "$(git log -1 --format='%an <%ae> 0 +0000' "$c")"
+    check_ident "committer of ${c%"${c#???????}"}" "$(git log -1 --format='%cn <%ce> 0 +0000' "$c")"
+    git log -1 --format=%B "$c" | check_trailers
+  done
+done
+exit 0

@@ -1,0 +1,191 @@
+{
+  "at": "2026-12-19T03:39:47.480Z",
+  "mode": "no-gemini + local",
+  "cases": 20,
+  "hit_at_1": 0.867,
+  "hit_at_3": 1,
+  "mean_iou": null,
+  "refusal_accuracy": 0.9,
+  "details": [
+    {
+      "id": "t01",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-140666-01"
+    },
+    {
+      "id": "t02",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-170979-07"
+    },
+    {
+      "id": "t03",
+      "inCorpus": true,
+      "hit1": false,
+      "hit3": true,
+      "refusalCorrect": false,
+      "iou": null,
+      "got": "refused (ifixit-171589-04, ifixit-171589-05)"
+    },
+    {
+      "id": "t04",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-171596-06"
+    },
+    {
+      "id": "t05",
+      "inCorpus": true,
+      "hit1": false,
+      "hit3": true,
+      "refusalCorrect": false,
+      "iou": null,
+      "got": "refused (ifixit-171600-09, ifixit-171600-05)"
+    },
+    {
+      "id": "t06",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-171597-10"
+    },
+    {
+      "id": "t07",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-158010-01"
+    },
+    {
+      "id": "t08",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-140666-05"
+    },
+    {
+      "id": "t09",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-171596-07"
+    },
+    {
+      "id": "t10",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-98094-03"
+    },
+    {
+      "id": "t11",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-171593-11"
+    },
+    {
+      "id": "t12",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-171600-06"
+    },
+    {
+      "id": "e01",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-140666-06"
+    },
+    {
+      "id": "e02",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-170979-02"
+    },
+    {
+      "id": "e03",
+      "inCorpus": true,
+      "hit1": true,
+      "hit3": true,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "ifixit-171589-04"
+    },
+    {
+      "id": "r01",
+      "inCorpus": false,
+      "hit1": false,
+      "hit3": false,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "refused (ifixit-170979-05, ifixit-170979-04)"
+    },
+    {
+      "id": "r02",
+      "inCorpus": false,
+      "hit1": false,
+      "hit3": false,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "refused (ifixit-171589-01, ifixit-171596-01)"
+    },
+    {
+      "id": "r03",
+      "inCorpus": false,
+      "hit1": false,
+      "hit3": false,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "refused (ifixit-98094-05)"
+    },
+    {
+      "id": "r04",
+      "inCorpus": false,
+      "hit1": false,
+      "hit3": false,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "refused ()"
+    },
+    {
+      "id": "r05",
+      "inCorpus": false,
+      "hit1": false,
+      "hit3": false,
+      "refusalCorrect": true,
+      "iou": null,
+      "got": "refused (ifixit-98094-01)"
+    }
+  ]
+}

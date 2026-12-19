@@ -26,3 +26,4 @@ indexer/out/
 .DS_Store
 .idea/
 .vscode/
+evals/.cache/

@@ -1,0 +1,3390 @@
+[
+ {
+  "id": "ifixit-158010-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Maintenance Frequency and Benefits",
+  "section": "Technique",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-158010-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Maintain+a+Prusa+i3+MK3+3D+Printer/158010#s330731",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Maintain a Prusa i3 MK3 3D Printer: Maintenance Frequency and Benefits",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Typically, a 3D printer should undergo general maintenance every few months, or approximately 500 hours of print time, whichever comes first.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "There is no specific rule for how often maintenance should be performed, but it's always best to periodically check the functionality of the components to ensure any issues are caught before they cause a print failure.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Caution: Before starting, it is recommended to check that the 3D printer is turned off and unplugged in order to avoid injury while evaluating the condition of its components.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-158010",
+  "doc_title": "How to Maintain a Prusa i3 MK3 3D Printer",
+  "doc_pages": 5,
+  "author": "Nikolai",
+  "safety": [
+   "heat",
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-158010-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Reasons for Maintenance",
+  "section": "Technique",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-158010-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Maintain+a+Prusa+i3+MK3+3D+Printer/158010#s330842",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Maintain a Prusa i3 MK3 3D Printer: Reasons for Maintenance",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "The benefits of properly maintaining a 3D printer include improved print quality, increased reliability, and longer lifespan.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Proper maintenance also helps to reduce the risk of damage to the printer and its components. As seen in the photos, a poorly maintained printer could result in damaged components (e.g. scratched rods), poor adhesion on the print sheet, and debris may eventually cause damage to the motors or electronics.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Also, a well maintained printer ensures safe operation, preventing the risk of injury from malfunctioning parts.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-158010",
+  "doc_title": "How to Maintain a Prusa i3 MK3 3D Printer",
+  "doc_pages": 5,
+  "author": "Nikolai",
+  "safety": [
+   "heat",
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-158010-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Cleaning the Printer",
+  "section": "Technique",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-158010-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Maintain+a+Prusa+i3+MK3+3D+Printer/158010#s330836",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Maintain a Prusa i3 MK3 3D Printer: Cleaning the Printer",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Note: In this step, 90% Isopropyl Alcohol is used - please read and be familiar with the labels and warnings for this cleaning solvent.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Warning: 90% Isopropyl Alcohol is flammable. Use with care.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Paper towels should be used to wipe down the exterior of the printer to remove old, greasy residue from the rods and clear away any accumulated dust or debris.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Then, lightly dampen a new paper towel with 90% Isopropyl Alcohol and clean the print surface.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Remove any excess filament or debris from the nozzle and extruder.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 6,
+    "text": "Note: If the residue is difficult to remove, you may turn the printer on, heat the nozzle to 250 degrees Celsius, turn the printer off, and scrub the burnt plastic off with a brass wire brush.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 7,
+    "text": "Caution: Ensure the printer is turned off before touching the brass wire brush to the extruder, as it may short the thermistor or heater cartridge wires.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 8,
+    "text": "Warning: Do not touch the nozzle with your hands while it is hot!",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-158010",
+  "doc_title": "How to Maintain a Prusa i3 MK3 3D Printer",
+  "doc_pages": 5,
+  "author": "Nikolai",
+  "safety": [
+   "heat",
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-158010-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Checking the Electronics",
+  "section": "Technique",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-158010-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Maintain+a+Prusa+i3+MK3+3D+Printer/158010#s330843",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Maintain a Prusa i3 MK3 3D Printer: Checking the Electronics",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Caution: When checking the electronics, ensure the printer is turned off and unplugged.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Visually inspect all wires of the printer, making sure that none of them are showing signs of wear.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Check the terminals on the power supply. If loose, tighten with a Phillips screwdriver.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Check the terminals and other connections on the Einsy main board. If loose, tighten with a Phillips screwdriver.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Note: All screws should be tightly fastened, all wires should be firmly plugged in, and the electronics should be free of any burn marks, corrosion, or melted plastic. Contact the manufacture's customer support if you find any defects.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-158010",
+  "doc_title": "How to Maintain a Prusa i3 MK3 3D Printer",
+  "doc_pages": 5,
+  "author": "Nikolai",
+  "safety": [
+   "heat",
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-158010-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Active Maintenance",
+  "section": "Technique",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-158010-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Maintain+a+Prusa+i3+MK3+3D+Printer/158010#s330837",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Maintain a Prusa i3 MK3 3D Printer: Active Maintenance",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "In addition to regular, scheduled maintenance of a 3D printer, occasionally it may be necessary to perform some additional maintenance",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "If you are experiencing layer shifts; check all motors, belts, and pulleys are able to be moved freely and are not obstructed.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "If the x, y, or z axis doesn't move easily and freely and the printer is sensing crashes you may add a small dot of lithium grease on the smooth rods, which will be incorporated into the bearings during use.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "If the nozzle is clogged, you may need to clear the nozzle orifice with an acupuncture needle",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Caution: A hot nozzle is a burn hazard, do not touch it with your hands.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 6,
+    "text": "Before, during, and after every print, check the condition of the fans and ensure they are not obstructed. The printer will not work if the fans are detected to be faulty.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-158010",
+  "doc_title": "How to Maintain a Prusa i3 MK3 3D Printer",
+  "doc_pages": 5,
+  "author": "Nikolai",
+  "safety": [
+   "heat",
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Technique",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-140666-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280836",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 1",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Set the nozzle temperature to your filament's recommended printing point.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "While the printer is heating, gently tug the filament and pull it out.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Technique",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-140666-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280838",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 2",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Remove the top right M3x14 heatsink fan screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the bottom right M3x20 heatsink fan screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Loosen but do not remove the M3x14 screws located under the extruder motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Loosen but do not remove the M3x14 screws located at the top behind the extruder feeder.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Technique",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-140666-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280839",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 3",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Ensure that the extruder motor cable has enough slack to be pulled apart.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "With the heatsink fan screws removed, gently pull apart the extruder encasing.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Technique",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-140666-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s282049",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 4",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "When the hotend is cool to the touch, gently remove it from its encasing.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Technique",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-140666-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280840",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 5",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Be careful with the cables attached to the hotend; too much stress on them can rip them off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Unscrew and remove the heatsink from the hotend.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 6",
+  "section": "Technique",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-140666-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280842",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 6",
+  "error_codes": [],
+  "parts": [],
+  "regions": [
+   {
+    "id": "ifixit-140666-06-m0",
+    "label": "Heater block and nozzle",
+    "bbox": [
+     0.41,
+     0.44,
+     0.54,
+     0.57
+    ],
+    "description": "Brass nozzle threaded into the heater block; this is where clogs form.",
+    "origin": "manual"
+   },
+   {
+    "id": "ifixit-140666-06-m1",
+    "label": "Wrench on heater block",
+    "bbox": [
+     0.36,
+     0.5,
+     0.64,
+     1.0
+    ],
+    "description": "Hold the heater block with a wrench so the nozzle can be turned.",
+    "origin": "manual"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Heat up the nozzle to 285 degrees Celsius. The heat will cause the block to expand and allow you to safely remove the parts.",
+    "image_region_id": "ifixit-140666-06-m0",
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "While gripping the block, unscrew the nozzle.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-07",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 7",
+  "section": "Technique",
+  "page_no": 7,
+  "image_url": "/pages/ifixit-140666-07.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280843",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 7",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Watch out for the brush being used to clean the nozzle; if the metal of the brush is harder than the nozzle then it will damage the nozzle.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "A brass brush is being used on the copper nozzle here so that no damage is caused. A brass brush will work fine for most nozzles but research your nozzle's metal to ensure that no damage is done to it.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Clean the nozzle with a metal brush.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-08",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 8",
+  "section": "Technique",
+  "page_no": 8,
+  "image_url": "/pages/ifixit-140666-08.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280844",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 8",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Grip the heatblock with the wrench.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Gently unscrew the heatsink thread.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Clean the heatsink thread with the brush.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-09",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 9",
+  "section": "Technique",
+  "page_no": 9,
+  "image_url": "/pages/ifixit-140666-09.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280845",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 9",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Clean the heatblock with the wirebrush.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-10",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 10",
+  "section": "Technique",
+  "page_no": 10,
+  "image_url": "/pages/ifixit-140666-10.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280846",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 10",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Heat the nozzle's temperature to 285 degrees Celsius for the heatblock to expand and grip it with a wrench.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Gently reattach the heatsink thread with your pliers, leaving some slack so that it is not flush with the heatblock.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Re-screw the cleaned nozzle but leave a gap between the nozzle and heatblock.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Screw the heatsink thread until it is flush with the heatblock.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Tighten the nozzle once again until you feel the that the nozzle's thread is touching the heatsink thread to ensure that filament does not build up in the heatblock threads.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-11",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 11",
+  "section": "Technique",
+  "page_no": 11,
+  "image_url": "/pages/ifixit-140666-11.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s280847",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 11",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Re-screw the heatsink to the thread.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Insert the hotend back in its encasing.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-140666-12",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 12",
+  "section": "Technique",
+  "page_no": 12,
+  "image_url": "/pages/ifixit-140666-12.webp",
+  "source_url": "https://www.ifixit.com/Guide/How+to+Unclog+a+Prusa+i3+MK3+Nozzle/140666#s282057",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "How to Unclog a Prusa i3 MK3 Nozzle: Step 12",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Re-screw the M3x14 screws.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Re-screw the M3x20 screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Your printer nozzle has now been properly cleaned and re-assembled!",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-140666",
+  "doc_title": "How to Unclog a Prusa i3 MK3 Nozzle",
+  "doc_pages": 12,
+  "author": "Kanlong Yang",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-170979-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363847",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 1",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Using the On/Off button, switch the printer into the Off position.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure your printer is off by visually inspecting the screen. If the screen is not lit up, your printer is off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Ensure the printer has cooled to room temperature before beginning disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-170979-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363797",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 2",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [
+   {
+    "id": "ifixit-170979-02-m0",
+    "label": "Two extruder cover screws",
+    "bbox": [
+     0.47,
+     0.35,
+     0.62,
+     0.52
+    ],
+    "description": "Screws holding the extruder cover over the filament sensor.",
+    "origin": "manual"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the top of the extruder head can be accessed.",
+    "image_region_id": "ifixit-170979-02-m0",
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the two 2.5mm X 10mm socket head screws. These screws secure the cover of the filament sensor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the filament sensor cover.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-170979-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363798",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 3",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the right.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the two 2.5mm X 40mm socket head screws while holding the extruder head firmly, keeping pressure on the opposite side.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure the screws have cleared the embedded square nuts on the back side.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Be careful not to lose the small springs that are held in place by the screws.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-170979-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363799",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 4",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the 3D-printed cover piece on top of the extruder access door. (Your printer might be missing this part.)",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-170979-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363802",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 5",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the 2.5mm X 30mm socket head screw located on the top left of the backside of the extruder head.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Rotate the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Remove the extruder access door from the extruder head.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Be careful not to lose the square nuts that hold the screws removed in Step 3. (They sit inside the extruder access door.)",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 6",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-170979-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363810",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 6",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the 2.5mm X 10mm socket head screw located behind the extruder access door that was removed in Step 5.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-170979-07",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 7",
+  "section": "Replacement · Filament Sensor",
+  "page_no": 7,
+  "image_url": "/pages/ifixit-170979-07.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Filament+Sensor+Replacement/170979#s363813",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Filament Sensor Replacement: Step 7",
+  "error_codes": [],
+  "parts": [
+   "Prusa i3 MK3 Filament Sensor"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the top of the extruder head can be accessed.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Locate the filament sensor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Hold the filament sensor in place while unplugging the wiring connection.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Use caution because the wiring connections may be fragile.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Remove the filament sensor.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-170979",
+  "doc_title": "Prusa i3 MK3 Filament Sensor Replacement",
+  "doc_pages": 7,
+  "author": "Bryce Rogers",
+  "safety": [
+   "mains"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-171593-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365455",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 1",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Using the On/Off button, switch the printer into the Off position.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure your printer is off by visually inspecting the screen. If the screen is not lit up, your printer is off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Ensure the printer has cooled to room temperature before beginning disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-171593-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365460",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 2",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the five 2.5mm X 10mm socket head screws on the back of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the back cover and pull it away from the extruder assembly. Do not put too much tension on the wires.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-171593-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365461",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 3",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm tension set screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Loosen the two 2.5mm X 18mm socket head screws on the right, holding on to the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Slightly loosen the 2.5mm X 18mm pivot screw on the left. This screw will act as a pivot for the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Pivot the motor to release the tension on the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-171593-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365467",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 4",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm and 2.5mm X 30mm socket head screws that hold the belt in. You do not need to remove these screws.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the belt from the belt grips by pulling the belt towards you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Un-feed the belt from its track. The belt should now be removed.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-171593-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s369606",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 5",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, ensure proper tension on the belt before reattaching the back cover of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "With the extruder assembly positioned in the center of the X-axis rails, press the top of the belt with moderate pressure. The top of the belt should not be able to touch the bottom of the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 6",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-171593-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365476",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 6",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the two 2.5mm X 10mm socket head screws that secure the Z-axis rod and screw bracket. Do this for both brackets.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-07",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 7",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 7,
+  "image_url": "/pages/ifixit-171593-07.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365477",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 7",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Lift the X-axis carriage off of the Z-axis rod and screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "The X-axis motor can be removed and placed to the side for easier disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Be careful not to damage any of the wiring.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-08",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 8",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 8,
+  "image_url": "/pages/ifixit-171593-08.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365471",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 8",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Place the X-axis carriage on the build plate and orient it so that the front of the extruder assembly is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Hold the X-axis rods and pull the rod mounting bracket off of the right side of the carriage assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Carefully slide the extruder assembly to the right off of the X-axis rods.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-09",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 9",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 9,
+  "image_url": "/pages/ifixit-171593-09.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365472",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 9",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Place the front of the extruder assembly on the build plate so you can access the back.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Locate the X-axis bearings on the back of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the lower bearing; it is not secured by zip ties.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-10",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 10",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 10,
+  "image_url": "/pages/ifixit-171593-10.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365515",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 10",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Use the side cutters to cut the existing zip ties.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Pull the zip ties out of the housing and discard.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the top two bearings from the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-11",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 11",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 11,
+  "image_url": "/pages/ifixit-171593-11.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365517",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 11",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, grease the X-axis bearings with the PRUSA Lubricant Applicator.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "When reinstalling the X-axis bearings, the balls inside the bearings should form a diagonal \"X\", not a vertical \"+\".",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171593-12",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 12",
+  "section": "Replacement · X-Axis Bearings",
+  "page_no": 12,
+  "image_url": "/pages/ifixit-171593-12.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Bearings+Replacement/171593#s365519",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Bearings Replacement: Step 12",
+  "error_codes": [],
+  "parts": [
+   "Small Zip-Ties (2)",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, slide the zip ties back into the slots of the housing and tighten them to secure the top two bearings.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-171593",
+  "doc_title": "Prusa i3 MK3 X-Axis Bearings Replacement",
+  "doc_pages": 12,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171589-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Replacement · X-Axis Belt",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-171589-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Belt+Replacement/171589#s365455",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Belt Replacement: Step 1",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Using the On/Off button, switch the printer into the Off position.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure your printer is off by visually inspecting the screen. If the screen is not lit up, your printer is off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Ensure the printer has cooled to room temperature before beginning disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171589",
+  "doc_title": "Prusa i3 MK3 X-Axis Belt Replacement",
+  "doc_pages": 5,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171589-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Replacement · X-Axis Belt",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-171589-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Belt+Replacement/171589#s365460",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Belt Replacement: Step 2",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the five 2.5mm X 10mm socket head screws on the back of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the back cover and pull it away from the extruder assembly. Do not put too much tension on the wires.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171589",
+  "doc_title": "Prusa i3 MK3 X-Axis Belt Replacement",
+  "doc_pages": 5,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171589-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Replacement · X-Axis Belt",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-171589-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Belt+Replacement/171589#s365461",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Belt Replacement: Step 3",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm tension set screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Loosen the two 2.5mm X 18mm socket head screws on the right, holding on to the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Slightly loosen the 2.5mm X 18mm pivot screw on the left. This screw will act as a pivot for the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Pivot the motor to release the tension on the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171589",
+  "doc_title": "Prusa i3 MK3 X-Axis Belt Replacement",
+  "doc_pages": 5,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171589-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Replacement · X-Axis Belt",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-171589-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Belt+Replacement/171589#s365467",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Belt Replacement: Step 4",
+  "error_codes": [],
+  "parts": [],
+  "regions": [
+   {
+    "id": "ifixit-171589-04-m0",
+    "label": "Belt clamp screws",
+    "bbox": [
+     0.37,
+     0.56,
+     0.58,
+     0.68
+    ],
+    "description": "Two screws clamping the X-axis belt to the carriage; loosen these to re-tension or remove the belt.",
+    "origin": "manual"
+   },
+   {
+    "id": "ifixit-171589-04-m1",
+    "label": "X-axis belt",
+    "bbox": [
+     0.0,
+     0.56,
+     1.0,
+     0.74
+    ],
+    "description": "The toothed X-axis belt running across the carriage.",
+    "origin": "manual"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": "ifixit-171589-04-m0",
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm and 2.5mm X 30mm socket head screws that hold the belt in. You do not need to remove these screws.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the belt from the belt grips by pulling the belt towards you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Un-feed the belt from its track. The belt should now be removed.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171589",
+  "doc_title": "Prusa i3 MK3 X-Axis Belt Replacement",
+  "doc_pages": 5,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171589-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Replacement · X-Axis Belt",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-171589-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Belt+Replacement/171589#s369606",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Belt Replacement: Step 5",
+  "error_codes": [],
+  "parts": [],
+  "regions": [
+   {
+    "id": "ifixit-171589-05-m0",
+    "label": "X-axis belt",
+    "bbox": [
+     0.13,
+     0.47,
+     0.7,
+     0.58
+    ],
+    "description": "The toothed X-axis belt between the motor and idler; check its tension here.",
+    "origin": "manual"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, ensure proper tension on the belt before reattaching the back cover of the extruder assembly.",
+    "image_region_id": "ifixit-171589-05-m0",
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "With the extruder assembly positioned in the center of the X-axis rails, press the top of the belt with moderate pressure. The top of the belt should not be able to touch the bottom of the belt.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-171589",
+  "doc_title": "Prusa i3 MK3 X-Axis Belt Replacement",
+  "doc_pages": 5,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-171596-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s365455",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 1",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Using the On/Off button, switch the printer into the Off position.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure your printer is off by visually inspecting the screen. If the screen is not lit up, your printer is off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Ensure the printer has cooled to room temperature before beginning disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-171596-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s365460",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 2",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the five 2.5mm X 10mm socket head screws on the back of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the back cover and pull it away from the extruder assembly. Do not put too much tension on the wires.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-171596-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s365461",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 3",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm tension set screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Loosen the two 2.5mm X 18mm socket head screws on the right, holding on to the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Slightly loosen the 2.5mm X 18mm pivot screw on the left. This screw will act as a pivot for the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Pivot the motor to release the tension on the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-171596-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s365467",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 4",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm and 2.5mm X 30mm socket head screws that hold the belt in. You do not need to remove these screws.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the belt from the belt grips by pulling the belt towards you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Un-feed the belt from its track. The belt should now be removed.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-171596-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s369606",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 5",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, ensure proper tension on the belt before reattaching the back cover of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "With the extruder assembly positioned in the center of the X-axis rails, press the top of the belt with moderate pressure. The top of the belt should not be able to touch the bottom of the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 6",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-171596-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s365476",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 6",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the two 2.5mm X 10mm socket head screws that secure the Z-axis rod and screw bracket. Do this for both brackets.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171596-07",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 7",
+  "section": "Replacement · X-Axis Carriage",
+  "page_no": 7,
+  "image_url": "/pages/ifixit-171596-07.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+X-Axis+Carriage+Replacement/171596#s365477",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 X-Axis Carriage Replacement: Step 7",
+  "error_codes": [],
+  "parts": [],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Lift the X-axis carriage off of the Z-axis rod and screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "The X-axis motor can be removed and placed to the side for easier disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Be careful not to damage any of the wiring.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-171596",
+  "doc_title": "Prusa i3 MK3 X-Axis Carriage Replacement",
+  "doc_pages": 7,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-171600-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365545",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 1",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Using the On/Off button, switch the printer into the Off position.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure your printer is off by visually inspecting the screen. If the screen is not lit up, your printer is off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Ensure the printer has cooled to room temperature before beginning disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-171600-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365550",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 2",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Move the X-axis carriage to the highest Z-axis height for optimal accessibility.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove magnetic build plate.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-171600-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365551",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 3",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Remove the nine 2.5mm X 12mm flat-head countersink screws from the heat bead.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Lift and set the heat bed aside to access the heat bed mounting bracket.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-171600-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365553",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 4",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the two 2.5mm X 10mm socket head screws holding the Y-axis belt motor bracket.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "During reassembly, these screws will be used to properly tension the Y-axis belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-171600-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365555",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 5",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Use the side cutters to cut and remove the four zip ties that secure the Y-axis rods.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 6",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-171600-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365556",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 6",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Lift the heat bed mounting bracket assembly from the printer.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the Y-axis rods from the heat bed mounting bracket assembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-07",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 7",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 7,
+  "image_url": "/pages/ifixit-171600-07.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365558",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 7",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Rotate the heat bed mounting bracket assembly to access the bottom side.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the Y-axis belt from the Y-axis belt grip.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the heat bed mounting bracket assembly and set it aside to complete the next steps.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-08",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 8",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 8,
+  "image_url": "/pages/ifixit-171600-08.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365560",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 8",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the heat bed mounting bracket so that you are looking at the top side.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Use the 5.5mm nut driver to remove the six 5.5mm u-bolt nuts.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Orient the heat bed mounting bracket so that you are looking at the bottom side.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Remove the three sets of U-bolts and Y-axis bearings.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171600-09",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 9",
+  "section": "Replacement · Y-Axis Bearings",
+  "page_no": 9,
+  "image_url": "/pages/ifixit-171600-09.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Y-Axis+Bearings+Replacement/171600#s365561",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Y-Axis Bearings Replacement: Step 9",
+  "error_codes": [],
+  "parts": [
+   "2.5mm Zip Ties",
+   "LM8UU Linear Bearings"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, grease the Y-axis bearings with the PRUSA Lubricant Applicator.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "When reinstalling the Y-axis bearings, the balls inside the bearings should form a diagonal \"X\", not a vertical \"+\".",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-171600",
+  "doc_title": "Prusa i3 MK3 Y-Axis Bearings Replacement",
+  "doc_pages": 9,
+  "author": "Cade SmithMartin",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 1",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-171597-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365455",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 1",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing to the left.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Using the On/Off button, switch the printer into the Off position.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Ensure your printer is off by visually inspecting the screen. If the screen is not lit up, your printer is off.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Ensure the printer has cooled to room temperature before beginning disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 2",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-171597-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365460",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 2",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the five 2.5mm X 10mm socket head screws on the back of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the back cover and pull it away from the extruder assembly. Do not put too much tension on the wires.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 3",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-171597-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365461",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 3",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm tension set screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Loosen the two 2.5mm X 18mm socket head screws on the right, holding on to the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Slightly loosen the 2.5mm X 18mm pivot screw on the left. This screw will act as a pivot for the X-axis motor.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Pivot the motor to release the tension on the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 4",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-171597-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365467",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 4",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing away from you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Loosen the 2.5mm X 18mm and 2.5mm X 30mm socket head screws that hold the belt in. You do not need to remove these screws.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the belt from the belt grips by pulling the belt towards you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Un-feed the belt from its track. The belt should now be removed.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 5",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-171597-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s369606",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 5",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, ensure proper tension on the belt before reattaching the back cover of the extruder assembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "With the extruder assembly positioned in the center of the X-axis rails, press the top of the belt with moderate pressure. The top of the belt should not be able to touch the bottom of the belt.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 6",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-171597-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365476",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 6",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the printer so that the screen is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the two 2.5mm X 10mm socket head screws that secure the Z-axis rod and screw bracket. Do this for both brackets.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-07",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 7",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 7,
+  "image_url": "/pages/ifixit-171597-07.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365477",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 7",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Lift the X-axis carriage off of the Z-axis rod and screw.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "The X-axis motor can be removed and placed to the side for easier disassembly.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Be careful not to damage any of the wiring.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-08",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 8",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 8,
+  "image_url": "/pages/ifixit-171597-08.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365481",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 8",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Place the X-axis carriage on the build plate so that the front of the extruder assembly is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the two 2.5mm X 18mm socket head screws on both of the Z-axis screw guides. There is one on each side of the carriage assembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-09",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 9",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 9,
+  "image_url": "/pages/ifixit-171597-09.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365482",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 9",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Orient the X-axis carriage so that the bottom of the screw guide is facing you.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Use a blunt ram tool to push the Z-axis bearings out of the housing. Be sure to push the bearings out from the bottom side.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-171597-10",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK3",
+  "title": "Step 10",
+  "section": "Replacement · Z-Axis Bearings",
+  "page_no": 10,
+  "image_url": "/pages/ifixit-171597-10.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+MK3+Z-Axis+Bearings+Replacement/171597#s365575",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 MK3 Z-Axis Bearings Replacement: Step 10",
+  "error_codes": [],
+  "parts": [
+   "LM8UU Linear Bearings(x4)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "During reassembly, grease the Z-axis bearings with the PRUSA Lubricant Applicator.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-171597",
+  "doc_title": "Prusa i3 MK3 Z-Axis Bearings Replacement",
+  "doc_pages": 10,
+  "author": "Cade SmithMartin",
+  "safety": [],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-98094-01",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK2",
+  "title": "Step 1",
+  "section": "Replacement · Nozzle",
+  "page_no": 1,
+  "image_url": "/pages/ifixit-98094-01.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+Mk2++Nozzle+Replacement/98094#s179851",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 Mk2  Nozzle Replacement: Step 1",
+  "error_codes": [],
+  "parts": [
+   "3D printer nozzle (e3D V6)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Turn the 3D printer on using the power switch.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Move the head to the highest position on the Z axis. This provides working room to access the head.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Heat the nozzle up. This step depends on what type of filament is currently in the machine (e.g. 190 for PLA, 220 for ABS).",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Remove filament from the 3D printer.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "Clean off the old nozzle with tweezers.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-98094",
+  "doc_title": "Prusa i3 Mk2  Nozzle Replacement",
+  "doc_pages": 6,
+  "author": "Aubrey Woern",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-98094-02",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK2",
+  "title": "Step 2",
+  "section": "Replacement · Nozzle",
+  "page_no": 2,
+  "image_url": "/pages/ifixit-98094-02.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+Mk2++Nozzle+Replacement/98094#s180162",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 Mk2  Nozzle Replacement: Step 2",
+  "error_codes": [],
+  "parts": [
+   "3D printer nozzle (e3D V6)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Remove the 1 X M3 Bolt holding on the fan shroud on the outlet of the fan.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the fan shroud.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Remove the 2 X M3 Bolts holding on the blower fan.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Remove the fan and place it in a safe location.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 5,
+    "text": "The wires are still attached to the fan, be careful to not break the connectors.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-98094",
+  "doc_title": "Prusa i3 Mk2  Nozzle Replacement",
+  "doc_pages": 6,
+  "author": "Aubrey Woern",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-98094-03",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK2",
+  "title": "Step 3",
+  "section": "Replacement · Nozzle",
+  "page_no": 3,
+  "image_url": "/pages/ifixit-98094-03.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+Mk2++Nozzle+Replacement/98094#s180164",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 Mk2  Nozzle Replacement: Step 3",
+  "error_codes": [],
+  "parts": [
+   "3D printer nozzle (e3D V6)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Remove the 2 X M3 Bolts from the Extruder Plate.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-98094",
+  "doc_title": "Prusa i3 Mk2  Nozzle Replacement",
+  "doc_pages": 6,
+  "author": "Aubrey Woern",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-98094-04",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK2",
+  "title": "Step 4",
+  "section": "Replacement · Nozzle",
+  "page_no": 4,
+  "image_url": "/pages/ifixit-98094-04.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+Mk2++Nozzle+Replacement/98094#s180165",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 Mk2  Nozzle Replacement: Step 4",
+  "error_codes": [],
+  "parts": [
+   "3D printer nozzle (e3D V6)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Remove the two M3 Bolts that are holding on the Extruder Cooling Fan.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Remove the Extruder Plate carefully, and avoid touching the hot metal print head.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Leave one bolt on the back of the fan so that the fan stays attached to the rest of the assembly.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-98094",
+  "doc_title": "Prusa i3 Mk2  Nozzle Replacement",
+  "doc_pages": 6,
+  "author": "Aubrey Woern",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-98094-05",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK2",
+  "title": "Step 5",
+  "section": "Replacement · Nozzle",
+  "page_no": 5,
+  "image_url": "/pages/ifixit-98094-05.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+Mk2++Nozzle+Replacement/98094#s180166",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 Mk2  Nozzle Replacement: Step 5",
+  "error_codes": [],
+  "parts": [
+   "3D printer nozzle (e3D V6)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Make sure the nozzle is heated up before doing this step to prevent damage to the print head.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Use an adjustable crescent wrench and a 7mm wrench or socket to remove the old nozzle.",
+    "image_region_id": null,
+    "check_question": null
+   }
+  ],
+  "doc_id": "ifixit-98094",
+  "doc_title": "Prusa i3 Mk2  Nozzle Replacement",
+  "doc_pages": 6,
+  "author": "Aubrey Woern",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ },
+ {
+  "id": "ifixit-98094-06",
+  "source": "ifixit",
+  "device": "Prusa 3D Printer",
+  "model": "Prusa i3 MK2",
+  "title": "Step 6",
+  "section": "Replacement · Nozzle",
+  "page_no": 6,
+  "image_url": "/pages/ifixit-98094-06.webp",
+  "source_url": "https://www.ifixit.com/Guide/Prusa+i3+Mk2++Nozzle+Replacement/98094#s180167",
+  "license": "CC BY-NC-SA 3.0",
+  "caption": "Prusa i3 Mk2  Nozzle Replacement: Step 6",
+  "error_codes": [],
+  "parts": [
+   "3D printer nozzle (e3D V6)"
+  ],
+  "regions": [],
+  "steps": [
+   {
+    "n": 1,
+    "text": "Screw in the new nozzle using a socket to get the threads started.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 2,
+    "text": "Use a crescent wrench and a 7mm wrench or socket to tighten a quarter turn past hand tight.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 3,
+    "text": "Do not over tighten. Damage to the nozzle or print head could occur.",
+    "image_region_id": null,
+    "check_question": null
+   },
+   {
+    "n": 4,
+    "text": "Insert some new filament and push it through to test the connection.",
+    "image_region_id": null,
+    "check_question": "Did that fix the problem?"
+   }
+  ],
+  "doc_id": "ifixit-98094",
+  "doc_title": "Prusa i3 Mk2  Nozzle Replacement",
+  "doc_pages": 6,
+  "author": "Aubrey Woern",
+  "safety": [
+   "heat"
+  ],
+  "captioned": false
+ }
+]

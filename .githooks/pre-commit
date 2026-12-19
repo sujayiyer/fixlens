@@ -1,0 +1,4 @@
+#!/bin/sh
+. "$(git rev-parse --show-toplevel)/.githooks/identity.sh"
+check_ident author "$(git var GIT_AUTHOR_IDENT)"
+check_ident committer "$(git var GIT_COMMITTER_IDENT)"

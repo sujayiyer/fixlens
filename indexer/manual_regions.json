@@ -1,0 +1,76 @@
+{
+  "ifixit-140666-06": [
+    {
+      "id": "ifixit-140666-06-m0",
+      "label": "Heater block and nozzle",
+      "bbox": [
+        0.41,
+        0.44,
+        0.54,
+        0.57
+      ],
+      "description": "Brass nozzle threaded into the heater block; this is where clogs form."
+    },
+    {
+      "id": "ifixit-140666-06-m1",
+      "label": "Wrench on heater block",
+      "bbox": [
+        0.36,
+        0.5,
+        0.64,
+        1.0
+      ],
+      "description": "Hold the heater block with a wrench so the nozzle can be turned."
+    }
+  ],
+  "ifixit-170979-02": [
+    {
+      "id": "ifixit-170979-02-m0",
+      "label": "Two extruder cover screws",
+      "bbox": [
+        0.47,
+        0.35,
+        0.62,
+        0.52
+      ],
+      "description": "Screws holding the extruder cover over the filament sensor."
+    }
+  ],
+  "ifixit-171589-05": [
+    {
+      "id": "ifixit-171589-05-m0",
+      "label": "X-axis belt",
+      "bbox": [
+        0.13,
+        0.47,
+        0.7,
+        0.58
+      ],
+      "description": "The toothed X-axis belt between the motor and idler; check its tension here."
+    }
+  ],
+  "ifixit-171589-04": [
+    {
+      "id": "ifixit-171589-04-m0",
+      "label": "Belt clamp screws",
+      "bbox": [
+        0.37,
+        0.56,
+        0.58,
+        0.68
+      ],
+      "description": "Two screws clamping the X-axis belt to the carriage; loosen these to re-tension or remove the belt."
+    },
+    {
+      "id": "ifixit-171589-04-m1",
+      "label": "X-axis belt",
+      "bbox": [
+        0.0,
+        0.56,
+        1.0,
+        0.74
+      ],
+      "description": "The toothed X-axis belt running across the carriage."
+    }
+  ]
+}
